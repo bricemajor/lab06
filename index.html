@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Web Portfolio</h1>
+        <p>Learning HTML step-by-step</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#basics">Web Development Basics</a></li>
+                <li><a href="#sample">Sample Code</a></li>
+                <li><a href="#schedule">Weekly Schedule</a></li>
+                <li><a href="#lab">Lab Details</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            
+            <figure>
+                <img src="https://www.w3schools.com/howto/img_avatar2.png" alt="Cartoon avatar of a woman with blonde hair" width="150">
+                <figcaption>This is a figure element with an image and caption.</figcaption>
+            </figure>
+            
+            <p>I love web development! <br>
+            It allows me to build cool things with just code.</p>
+            <p>HTML uses tags like &lt;div&gt; and &lt;section&gt; to organize content.</p>
+        </section>
+
+        <section id="basics">
+            <h2>Web Development Basics</h2>
+            <p>HTML stands for HyperText Markup Language. It structures content using tags like &lt;h1&gt;, &lt;p&gt;, and &lt;img&gt;.</p>
+        </section>
+        
+        <section id="sample">
+            <h2>Sample Code</h2>
+            <pre>
+function hello() {
+  console.log("hello, world!");
+}
+            </pre>
+            <blockquote>"Web development is like magic — except it's real and you can learn it."</blockquote>
+        </section>
+        
+        <section id="schedule">
+            <h2>Weekly Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Activity</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Lecture</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Lab</td>
+                        <td>2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Project Work</td>
+                        <td>1:00 PM</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">&copy; 2025 Your Name - All rights reserved</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="lab">
+            <h2>Lab Details</h2>
+            <p>Lab sessions take place every Wednesday in EnGeo2203 at 2:00 PM. Attendance is required.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Made with &hearts; and HTML</p>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+        <p>Last updated: August 26, 2025</p>
+    </footer>
+
+
+
+ <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name">
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p>
+                    <label for="color">Favorite Color:</label>
+                    <input type="color"> 
+
+                    </p>
+                <p>
+                    <label for="birthday">Birthday:</label><br>
+                    <input type="date" id="birthday" name="birthday">
+                </p>
+
+                    <legend>Are you enjoying this lab?</legend>
+                    <input type="radio" id="enjoy_yes" name="enjoy_lab" value="yes">
+                    <label for="enjoy_yes">Yes</label><br>
+                    <input type="radio" id="enjoy_no" name="enjoy_lab" value="no">
+                    <label for="enjoy_no">No</label>
+
+                <p>
+                    <label for="course">Course:</label><br>
+                    <select id="course" name="course">
+                        <option value="it301">IT302</option>
+                        <option value="cs101">CS149</option>
+                        <option value="ds220">IT215</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="feedback">Any feedback?</label><br>
+                    <textarea id="feedback" name="feedback" rows="4" cols="30"></textarea>
+                </p>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+
+
+</section>
+
+
+</body>
+
+
+
+</html>
